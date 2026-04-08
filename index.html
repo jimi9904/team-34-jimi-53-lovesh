@@ -13,11 +13,22 @@
     }
 
     nav a {
-      margin: 0 16px;
+      margin: 0 8px;
       text-decoration: none;
-      color: #333;
+      color: #fff;
       font-weight: 600;
+      padding: 8px 20px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: opacity 0.2s;
     }
+
+    nav a:hover { opacity: 0.8; }
+
+    nav a[href="#home"]     { background-color: #4f46e5; }
+    nav a[href="#about"]    { background-color: #0ea5e9; }
+    nav a[href="#services"] { background-color: #10b981; }
+    nav a[href="#contact"]  { background-color: #f59e0b; }
   </style>
 </head>
 <body>
